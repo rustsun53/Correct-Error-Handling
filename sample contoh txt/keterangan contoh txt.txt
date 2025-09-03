@@ -1,0 +1,9 @@
+keterangan copy pastekan file contoh.txt 
+pindahkan kehalaman :
+folder project Rust(di samping Cargo.toml dan folder src). 
+agar erornya menjadi hilang pada bagian 
+
+match baca_file("contoh.txt") {
+        Ok(isi) => println!("Isi file:\n{}", isi),
+        Err(e) => println!("Gagal membaca file: {}", e),
+    }

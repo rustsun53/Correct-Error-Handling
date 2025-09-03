@@ -1,0 +1,1 @@
+jika muncul kalimat ini di terminal berarti berhasil file contoh.txt, 
